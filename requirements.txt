@@ -1,0 +1,2 @@
+# Only needed to read the guides in a browser (README, "Reading the guides in your browser")
+jupyter-book>=2   # Jupyter Book 2; installs Node for you if missing

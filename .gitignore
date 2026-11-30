@@ -1,0 +1,9 @@
+.DS_Store
+*~
+#*#
+.#*
+lily-notes/
+
+# Book build output and its Python environment
+_build/
+.venv/

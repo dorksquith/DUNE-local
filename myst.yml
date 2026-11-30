@@ -1,0 +1,18 @@
+# Jupyter Book 2 configuration: read these guides in a browser
+#   (see "Reading the guides in your browser" in README.md)
+#   jupyter book start      live preview at the address it prints
+version: 1
+project:
+  title: DUNE-local
+  toc:
+    - file: README.md
+    - file: 01-CVMFS.md
+    - file: 02-Pandora.md
+    - file: 03-Data.md
+  error_rules:
+    # Links to headings by their automatic anchor (#install-macfuse) work on GitHub too;
+    # don't warn that they aren't explicit (name)= labels.
+    - rule: reference-target-explicit
+      severity: ignore
+site:
+  template: book-theme
